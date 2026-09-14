@@ -1,0 +1,33 @@
+{
+  "id": "resp_e1b01668-ed1c-49a0-a66c-3b0fd2d72bc5",
+  "object": "chat.completion",
+  "created": 1789404325,
+  "model": "c35c537b-5bda-4919-bc30-b8b710674ad5",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Naps. Next question.\n\n<details type=\"tool_calls\" done=\"true\" id=\"tooluse_ecSQtUpuk3rQeQlf0VZgkV\" name=\"generateImage\" arguments=\"{&quot;prompt&quot;:&quot;Single-panel CatGPT webcomic on white background. Thick uneven black marker strokes, intentionally sketchy. Human with dot eyes, black bob hair, brick/burgundy sweater (#8b4035). White cat with black patches sitting upright, half-closed eyes. Hand-written wobbly text, \\&quot;CATGPT\\&quot; title in rounded rectangle. Human asks: \\&quot;What&#39;s the meaning of life?\\&quot;. Cat responds: \\&quot;Naps. Next question.\\&quot;. @missfitcomics signature. 95% black-and-white, no shading.&quot;,&quot;image&quot;:[&quot;https://raw.githubusercontent.com/pollinations/pollinations/refs/heads/main/apps/catgpt/images/original-catgpt.png&quot;],&quot;size&quot;:&quot;1024x1024&quot;,&quot;model&quot;:&quot;google/gemini-3.1-flash-lite-image&quot;}\">\n<summary>Tool Executed</summary>\n{&quot;type&quot;:&quot;resource_link&quot;,&quot;uri&quot;:&quot;https://media.pollinations.ai/2fe0a2d02b706d5b00f7d69120ffaaaf0bf98a7c32b2b346cb1db0a5c181a2c1&quot;,&quot;name&quot;:&quot;Generated image&quot;,&quot;mimeType&quot;:&quot;image/jpeg&quot;}\n{\n  &quot;created&quot;: 1789404320,\n  &quot;data&quot;: [\n    {\n      &quot;url&quot;: &quot;https://media.pollinations.ai/2fe0a2d02b706d5b00f7d69120ffaaaf0bf98a7c32b2b346cb1db0a5c181a2c1&quot;,\n      &quot;media_type&quot;: &quot;image/jpeg&quot;,\n      &quot;revised_prompt&quot;: &quot;Single-panel CatGPT webcomic on white background. Thick uneven black marker strokes, intentionally sketchy. Human with dot eyes, black bob hair, brick/burgundy sweater (#8b4035). White cat with black patches sitting upright, half-closed eyes. Hand-written wobbly text, \\&quot;CATGPT\\&quot; title in rounded rectangle. Human asks: \\&quot;What&#39;s the meaning of life?\\&quot;. Cat responds: \\&quot;Naps. Next question.\\&quot;. @missfitcomics signature. 95% black-and-white, no shading.&quot;\n    }\n  ],\n  &quot;usage&quot;: {\n    &quot;input_tokens&quot;: 1232,\n    &quot;output_tokens&quot;: 1120,\n    &quot;total_tokens&quot;: 2352,\n    &quot;input_tokens_details&quot;: {\n      &quot;text_tokens&quot;: 1232,\n      &quot;image_tokens&quot;: 0\n    }\n  }\n}\n</details>\n\n![Generated image](<https://media.pollinations.ai/2fe0a2d02b706d5b00f7d69120ffaaaf0bf98a7c32b2b346cb1db0a5c181a2c1>)\n\n"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 13285,
+    "completion_tokens": 298,
+    "total_tokens": 13583,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "image_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  }
+}
